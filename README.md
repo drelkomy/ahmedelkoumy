@@ -17,6 +17,7 @@ I build robust, scalable and maintainable products, from the database to the adm
 
 **Backend**
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Fiber](https://img.shields.io/badge/Fiber-00ACD7?style=flat-square&logo=go&logoColor=white)
@@ -35,9 +36,12 @@ I build robust, scalable and maintainable products, from the database to the adm
 **Databases & Caching**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **DevOps & Tools**
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=flat-square&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
@@ -48,30 +52,48 @@ I build robust, scalable and maintainable products, from the database to the adm
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🎲 El Lamma: real-time multiplayer games platform
+> 🔒 = private repository (client work). 🌍 = live in production.
+
+### 🎲 El Lamma: real-time multiplayer games platform · 🔒 🌍
 Server-authoritative backend for nine multiplayer games (Ludo, Chess, Egyptian Dominoes, Snakes & Ladders, party games and more).
 Go modular monolith on Fiber with WebSockets, PostgreSQL, Redis and FCM push. It includes guest identity with rotating refresh sessions, live rooms and matches, and an admin panel built with Tailwind + htmx (staff roles and permissions, player moderation, reports). Ships as a Docker image with Prometheus metrics.
 `Go` `Fiber` `WebSockets` `PostgreSQL` `Redis` `Docker` · 🔗 [ellamagame.com](https://ellamagame.com/)
 
-### 💇 Dallik: salon booking & management (KSA)
-A full beauty-salon booking and management system: public website, Filament admin panel, Vue frontend and mobile APIs.
-`Laravel` `Go` `Vue` `Filament` `APIs` · 🔗 [dallik.com](https://www.dallik.com/)
+### 🚗 Makanak (مكانك): cars & mobiles marketplace · 🔒
+Classifieds marketplace for new and used cars and mobiles in Egypt. Free unlimited posting with paid per-listing promotion, saved searches, favorites, comparison, seller reports and moderation, payment gateways and refunds. An AI shopping assistant (n8n agent + Gemini) answers questions from the real inventory through a dedicated agent API. Built for scale: cursor pagination everywhere, a strict zero-N+1 query budget, per-route rate limits and S3 media.
+`Laravel 13` `Livewire` `Sanctum` `MariaDB` `Redis` `S3` `Tailwind` `AI Agent`
 
-### ⚖️ Beit Al Thiqa: law firm platform
-A multilingual law-firm website with online appointment booking, a Filament admin panel and APIs.
-`Laravel` `Tailwind` `Bootstrap` `Filament` · 🔗 [beitalthiqa.com](https://www.beitalthiqa.com/)
+### 🧾 Al-Tajir (التاجر): POS & business management · 🔒
+Point-of-sale and ERP backend in Go: sales, purchases, warehouses and branches, suppliers and customers, installments, expenses, damages, offers, loyalty points, service bookings, delivery areas and licensing. It has a JWT-authenticated REST API with Casbin role-based access and a web dashboard.
+`Go` `Gin` `GORM` `Casbin` `JWT` `SQLite` `Docker`
 
-### 📋 Moezez: company task management
+### 💇 Dallik: salon booking & management (KSA) · 🔒 🌍
+A full beauty-salon booking and management system: shops, services, staff, working hours, reservations, offers and discounts, packages and subscriptions, payments, ratings and a blog. It comes with a Filament admin panel with calendars and charts, Firebase notifications, PDF invoices and mobile APIs.
+`Laravel` `Filament` `Livewire` `Sanctum` `Firebase` `Tailwind` · 🔗 [dallik.com](https://www.dallik.com/)
+
+### ⚖️ Beit Al Thiqa: law firm platform · 🔒 🌍
+A multilingual (AR/EN) law-firm website: services, cases, consultations and online appointment booking, staff, job applications, client opinions and a blog. It includes a Filament admin panel with roles and permissions, and SEO sitemaps.
+`Laravel` `Filament` `Livewire` `Tailwind` `Localization` · 🔗 [beitalthiqa.com](https://www.beitalthiqa.com/)
+
+### 🏛️ Armenza: interior & architectural design studio · 🔒
+A multilingual website for an interior and architectural design studio: project portfolio by category, services, consultation and reservation requests, careers and a blog, with themeable designs. It has a Filament admin panel and ships as a single-container Docker image (Nginx + PHP-FPM + Supervisor for queues and the scheduler).
+`Laravel` `Filament` `Livewire` `Tailwind` `Alpine.js` `Docker`
+
+### 🏢 Elboraq: consulting & investment company (Egypt / KSA) · 🔒 🌍
+A consulting company website with services, investment opportunities, trainings, appointments and job applications, reviews, comments and a blog, plus IP blocking. It has a Bootstrap (RTL) frontend and an AdminLTE + Tailwind admin panel with Vue components.
+`Laravel` `Livewire` `Vue` `Bootstrap` `Tailwind` · 🔗 [elporaq.com](https://elporaq.com/)
+
+### 🏠 Real Estate Platform: property listings (in progress)
+A real-estate platform designed as a modular monolith: agencies and agents, properties and listings (sale/rent) with a publication workflow, locations, media, leads, viewings, favorites and moderation.
+`Laravel` `Livewire` `Tailwind` `Redis` `Docker` · 📂 [repo](https://github.com/drelkomy/real-estate-platform)
+
+### 📋 Moezez: company task management · 🌍
 A task management system for companies, with a Filament admin panel, mobile apps and REST APIs.
 `Laravel` `Vue` `REST APIs` · 🔗 [moezez.com](https://moezez.com/admin)
 
-### 🏢 Elboraq: consulting company (Egypt / KSA)
-A consulting company website with a Bootstrap MVC frontend, a Tailwind admin panel and API integration.
-`Laravel` `Bootstrap` `Tailwind` · 🔗 [elporaq.com](https://elporaq.com/)
-
-### 🌐 Drkomy: personal & team portfolio
+### 🌐 Drkomy: personal & team portfolio · 🌍
 A multilingual portfolio website with a Tailwind frontend, a Bootstrap admin panel and APIs.
 `Laravel` `Tailwind` `Bootstrap` · 🔗 [drkomy.com](https://drkomy.com/)
 
@@ -82,7 +104,7 @@ A multilingual portfolio website with a Tailwind frontend, a Bootstrap admin pan
 | Repository | Description | Tech |
 | --- | --- | --- |
 | [**laravel-otp**](https://github.com/drelkomy/laravel-otp) | Production-ready OTP verification package for Laravel. Queued emails, hashed codes, expiry, attempt limits, resend throttling, replay protection, an `OtpRule` validation rule and events. Docs in English and Arabic. | `PHP` `Laravel` |
-| [**real-estate-platform**](https://github.com/drelkomy/real-estate-platform) | Real-estate listings platform (in progress). | `Laravel` `Blade` |
+| [**real-estate-platform**](https://github.com/drelkomy/real-estate-platform) | Real-estate listings platform (in progress). | `Laravel` `Livewire` |
 
 ---
 
