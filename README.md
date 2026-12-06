@@ -54,16 +54,16 @@ I build robust, scalable and maintainable products, from the database to the adm
 
 ## 🚀 Projects
 
-> 🔒 = private repository (client work). 🌍 = live in production.
+> 🔒 = private repository (client work). 🌍 = live in production. 🤝 = built with a team.
 
 ### 🎲 El Lamma: real-time multiplayer games platform · 🔒 🌍
 Server-authoritative backend for nine multiplayer games (Ludo, Chess, Egyptian Dominoes, Snakes & Ladders, party games and more).
 Go modular monolith on Fiber with WebSockets, PostgreSQL, Redis and FCM push. It includes guest identity with rotating refresh sessions, live rooms and matches, and an admin panel built with Tailwind + htmx (staff roles and permissions, player moderation, reports). Ships as a Docker image with Prometheus metrics.
 `Go` `Fiber` `WebSockets` `PostgreSQL` `Redis` `Docker` · 🔗 [ellamagame.com](https://ellamagame.com/)
 
-### 🚗 Makanak (مكانك): cars & mobiles marketplace · 🔒
+### 🚗 Makanak (مكانك): cars & mobiles marketplace · 🔒 🌍
 Classifieds marketplace for new and used cars and mobiles in Egypt. Free unlimited posting with paid per-listing promotion, saved searches, favorites, comparison, seller reports and moderation, payment gateways and refunds. An AI shopping assistant (n8n agent + Gemini) answers questions from the real inventory through a dedicated agent API. Built for scale: cursor pagination everywhere, a strict zero-N+1 query budget, per-route rate limits and S3 media.
-`Laravel 13` `Livewire` `Sanctum` `MariaDB` `Redis` `S3` `Tailwind` `AI Agent`
+`Laravel 13` `Livewire` `Sanctum` `MariaDB` `Redis` `S3` `Tailwind` `AI Agent` · 🔗 [makankstore.com](https://makankstore.com/)
 
 ### 🧾 Al-Tajir (التاجر): POS & business management · 🔒
 Point-of-sale and ERP backend in Go: sales, purchases, warehouses and branches, suppliers and customers, installments, expenses, damages, offers, loyalty points, service bookings, delivery areas and licensing. It has a JWT-authenticated REST API with Casbin role-based access and a web dashboard.
@@ -100,6 +100,26 @@ A task management system for companies, with a Filament admin panel, mobile apps
 ### 🏢 GetZone: software & digital solutions company portfolio · 🔒
 A bilingual (AR/EN) corporate website for a tech agency: services, projects and a portfolio by category and type, products, clients, team members, testimonials, a process timeline, careers with job applications, and a blog with comments, likes and tags. It includes a Livewire admin dashboard with roles and permissions, editable home sections, leads and contact replies by email, visitor analytics and a full SEO toolkit (meta, redirects, sitemaps).
 `Laravel 13` `Livewire 4` `Tailwind` `Alpine.js` `Docker`
+
+---
+
+## 🤝 Collaborative Projects
+
+### 🏨 Tit4Booking: hotel booking & affiliate meta-search platform · 🔒 🤝
+A bilingual (AR/EN) hotel booking platform for the UAE, the GCC and the Arab world. It combines affiliate deep-link redirection to global providers with direct wholesale rates and a dynamic markup. Features include hotels, room types and rates, provider mapping, click and conversion tracking, affiliate profiles with wallets, payouts and payment links, price alerts, favorites, a blog and an SEO toolkit.
+`Laravel` `Livewire` `Tailwind` `Alpine.js` `Spatie` `Docker`
+
+### 🦆 9DUCKS: multi-tenant digital store & agents platform · 🔒 🤝
+A wholesale marketplace where agents get their own sub-store with a custom domain, store templates and subscription plans. It has supplier products and per-store pricing, quick orders, agent tiers and credit limits, wallets with deposits, recharge and payouts, multiple payment gateways, coupons, reviews, merchant webhooks and an API-key system. Real-time updates run over Laravel Reverb.
+`Laravel` `Livewire` `Reverb` `Sanctum` `Tailwind` `Redis` `Docker`
+
+### 📈 Go-CRM: multi-tenant SaaS CRM for marketing agencies · 🔒 🤝
+A SaaS CRM for digital-marketing agencies to manage operations, contacts, deals and platform accounts. It includes an AI engine and offline-first PWA sync. Built as a modular monolith with clean architecture (DTOs, handlers, services, repositories) and strict tenant isolation, with background workers.
+`Go` `Fiber` `GORM` `MySQL` `JWT` `PWA` `Docker`
+
+### 📱 ParentEye: live screen-sharing Android app · 🤝
+A native Android app that shares the phone's whole screen to any browser through a one-time link. It works over the internet through a Cloudflare Worker relay, or locally on the same Wi-Fi. Viewers need no account and nothing is recorded. Published on Google Play with AdMob monetization.
+`Kotlin` `Jetpack Compose` `Cloudflare Workers` `AdMob`
 
 ---
 
