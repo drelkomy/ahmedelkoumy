@@ -105,9 +105,9 @@ A bilingual (AR/EN) corporate website for a tech agency: services, projects and 
 
 ## 🤝 Collaborative Projects
 
-### 🏨 Tit4Booking: hotel booking & affiliate meta-search platform · 🔒 🤝
+### 🏨 Tit4Booking: hotel booking & affiliate meta-search platform · 🔒 🌍 🤝
 A bilingual (AR/EN) hotel booking platform for the UAE, the GCC and the Arab world. It combines affiliate deep-link redirection to global providers with direct wholesale rates and a dynamic markup. Features include hotels, room types and rates, provider mapping, click and conversion tracking, affiliate profiles with wallets, payouts and payment links, price alerts, favorites, a blog and an SEO toolkit.
-`Laravel` `Livewire` `Tailwind` `Alpine.js` `Spatie` `Docker`
+`Laravel` `Livewire` `Tailwind` `Alpine.js` `Spatie` `Docker` · 🔗 [tit4booking.com](https://tit4booking.com/)
 
 ### 🦆 9DUCKS: multi-tenant digital store & agents platform · 🔒 🌍 🤝
 A wholesale marketplace where agents get their own sub-store with a custom domain, store templates and subscription plans. It has supplier products and per-store pricing, quick orders, agent tiers and credit limits, wallets with deposits, recharge and payouts, multiple payment gateways, coupons, reviews, merchant webhooks and an API-key system. Real-time updates run over Laravel Reverb.
