@@ -6,7 +6,7 @@
 
 I build robust, scalable and maintainable products, from the database to the admin panel to the mobile API.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-drkomy.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://drkomy.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-drelkomy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drelkomy)
 [![Email](https://img.shields.io/badge/Email-contact@drkomy.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@drkomy.com)
 
 </div>
@@ -77,9 +77,13 @@ A full beauty-salon booking and management system: shops, services, staff, worki
 A multilingual (AR/EN) law-firm website: services, cases, consultations and online appointment booking, staff, job applications, client opinions and a blog. It includes a Filament admin panel with roles and permissions, and SEO sitemaps.
 `Laravel` `Filament` `Livewire` `Tailwind` `Localization` · 🔗 [beitalthiqa.com](https://www.beitalthiqa.com/)
 
-### 🏛️ Armenza: interior & architectural design studio · 🔒
+### 🏛️ Armenza: interior & architectural design studio · 🔒 🌍
 A multilingual website for an interior and architectural design studio: project portfolio by category, services, consultation and reservation requests, careers and a blog, with themeable designs. It has a Filament admin panel and ships as a single-container Docker image (Nginx + PHP-FPM + Supervisor for queues and the scheduler).
-`Laravel` `Filament` `Livewire` `Tailwind` `Alpine.js` `Docker`
+`Laravel` `Filament` `Livewire` `Tailwind` `Alpine.js` `Docker` · 🔗 [armenza.com.tr](https://armenza.com.tr/)
+
+### 🦷 Specialized Medical Center: dental & dermatology clinic · 🔒
+A bilingual (AR/EN) clinic website for dental cosmetics, implants, orthodontics, dermatology and laser treatments. It has doctor profiles, services by category, before/after cases, patient reviews, a medical blog, and appointment booking through WhatsApp or a phone call. It includes an admin dashboard with roles and permissions, translatable content, leads, visitor analytics and SEO (meta, redirects, sitemaps).
+`Laravel 13` `Livewire 4` `Tailwind` `Alpine.js` `Spatie` `Docker`
 
 ### 🏢 Elboraq: consulting & investment company (Egypt / KSA) · 🔒 🌍
 A consulting company website with services, investment opportunities, trainings, appointments and job applications, reviews, comments and a blog, plus IP blocking. It has a Bootstrap (RTL) frontend and an AdminLTE + Tailwind admin panel with Vue components.
@@ -93,9 +97,9 @@ A real-estate platform designed as a modular monolith: agencies and agents, prop
 A task management system for companies, with a Filament admin panel, mobile apps and REST APIs.
 `Laravel` `Vue` `REST APIs` · 🔗 [moezez.com](https://moezez.com/admin)
 
-### 🌐 Drkomy: personal & team portfolio · 🌍
-A multilingual portfolio website with a Tailwind frontend, a Bootstrap admin panel and APIs.
-`Laravel` `Tailwind` `Bootstrap` · 🔗 [drkomy.com](https://drkomy.com/)
+### 🏢 GetZone: software & digital solutions company portfolio · 🔒
+A bilingual (AR/EN) corporate website for a tech agency: services, projects and a portfolio by category and type, products, clients, team members, testimonials, a process timeline, careers with job applications, and a blog with comments, likes and tags. It includes a Livewire admin dashboard with roles and permissions, editable home sections, leads and contact replies by email, visitor analytics and a full SEO toolkit (meta, redirects, sitemaps).
+`Laravel 13` `Livewire 4` `Tailwind` `Alpine.js` `Docker`
 
 ---
 
