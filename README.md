@@ -109,9 +109,9 @@ A bilingual (AR/EN) corporate website for a tech agency: services, projects and 
 A bilingual (AR/EN) hotel booking platform for the UAE, the GCC and the Arab world. It combines affiliate deep-link redirection to global providers with direct wholesale rates and a dynamic markup. Features include hotels, room types and rates, provider mapping, click and conversion tracking, affiliate profiles with wallets, payouts and payment links, price alerts, favorites, a blog and an SEO toolkit.
 `Laravel` `Livewire` `Tailwind` `Alpine.js` `Spatie` `Docker`
 
-### 🦆 9DUCKS: multi-tenant digital store & agents platform · 🔒 🤝
+### 🦆 9DUCKS: multi-tenant digital store & agents platform · 🔒 🌍 🤝
 A wholesale marketplace where agents get their own sub-store with a custom domain, store templates and subscription plans. It has supplier products and per-store pricing, quick orders, agent tiers and credit limits, wallets with deposits, recharge and payouts, multiple payment gateways, coupons, reviews, merchant webhooks and an API-key system. Real-time updates run over Laravel Reverb.
-`Laravel` `Livewire` `Reverb` `Sanctum` `Tailwind` `Redis` `Docker`
+`Laravel` `Livewire` `Reverb` `Sanctum` `Tailwind` `Redis` `Docker` · 🔗 [9ducks.com](https://9ducks.com/)
 
 ### 📈 Go-CRM: multi-tenant SaaS CRM for marketing agencies · 🔒 🤝
 A SaaS CRM for digital-marketing agencies to manage operations, contacts, deals and platform accounts. It includes an AI engine and offline-first PWA sync. Built as a modular monolith with clean architecture (DTOs, handlers, services, repositories) and strict tenant isolation, with background workers.
